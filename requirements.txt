@@ -1,0 +1,7 @@
+customtkinter
+CTkListbox
+tkinterdnd2
+auto-py-to-exe
+CTkMessagebox
+cryptography
+sqlalchemy
