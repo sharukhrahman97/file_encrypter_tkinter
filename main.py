@@ -2,13 +2,18 @@ from tkinter import (
     filedialog,
     END,
 )
-import customtkinter as ctk
-from customtkinter import CTkLabel, CTkTabview, CTkEntry, CTkButton, CTkFont, CTkTextbox
 from tkinterdnd2 import DND_FILES, TkinterDnD
+import customtkinter as ctk
+from customtkinter import CTkLabel, CTkTabview, CTkEntry, CTkButton, CTkFont
 import os
 from CTkListbox import CTkListbox
 from CTkMessagebox import CTkMessagebox
 from test import encrypt, decrypt, FileNameDatabase
+
+
+# ctk.set_appearance_mode("Dark")
+# #"blue", "green", "dark-blue", "sweetkind"
+# ctk.set_default_color_theme("sweetkind")
 
 
 class Tk(ctk.CTk, TkinterDnD.DnDWrapper):
@@ -86,10 +91,11 @@ def encrypt_password_box(master):
     )
 
 
-def encrypt_file(master):
+def encrypt_file(master,update_listbox):
     if EncryptInputs.file_path and EncryptInputs.password:
         try:
             encrypt(EncryptInputs.file_path, EncryptInputs.password)
+            update_listbox()
             CTkMessagebox(
                 master, title="Success", message="File encrypted successfully!"
             )
@@ -99,14 +105,14 @@ def encrypt_file(master):
         CTkMessagebox(master, title="Error", message="Fill everything!")
 
 
-def encrypt_button(master):
+def encrypt_button(master,update_listbox):
     button = CTkButton(
         master,
         text="Begin Encrypt",
         font=CTkFont(family="Arial", size=16, weight="bold"),
         width=250,
         height=30,
-        command=lambda: encrypt_file(master),
+        command=lambda: encrypt_file(master,update_listbox),
     )
     button.grid(row=5, column=0, padx=10, columnspan=2, pady=(20, 20))
 
@@ -196,10 +202,10 @@ def tab_bar(tk: Tk):
 
     encrypt_file_picker(encrypt_master)
     encrypt_password_box(encrypt_master)
-    encrypt_button(encrypt_master)
 
     update_listbox = decrypt_file_picker(decrypt_master)
     decrypt_password_box(decrypt_master)
+    encrypt_button(encrypt_master, update_listbox)
     decrypt_button(decrypt_master, update_listbox)
 
 
