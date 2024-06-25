@@ -1,14 +1,13 @@
 # File vault
 
 ## Given Task
-```
-File Encryption prevents unauthorized access to files by those who physically access a computer/drive.
-This is especially important to protect lost/stolen devices' data/information against unauthorised
-accesses.
-For this exercise, you will be designing software (IOS patch) that protects data while sitting on
-systems' storage, and then adding and implementing this on your selected Operating System.
-Follow the steps below in order, as you might find it harder if you don't. Complete each step beforemoving on to the next.
-```
+
+- File Encryption prevents unauthorized access to files by those who physically access a computer/drive.
+- This is especially important to protect lost/stolen devices' data/information against unauthorised accesses.
+- For this exercise, you will be designing software (IOS patch) that protects data while sitting on systems' storage, and then adding and implementing this on your selected Operating System.
+- Follow the steps below in order, as you might find it harder if you don't. 
+- Complete each step beforemoving on to the next.
+
 
 - [x] List the essential features that a File Encryption should have. Look at similar products for this (e.g.,macOS FileVault).
 - [x] Design your software/patch to be added to your selected. This should involve communications with the existing parts of the OS.
