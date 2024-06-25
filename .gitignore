@@ -4,3 +4,6 @@ decrypted_files
 encrypted_files
 toc.db
 output
+test_toc.db
+dummy.txt
+main.py.lprof

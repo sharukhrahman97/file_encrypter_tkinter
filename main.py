@@ -8,7 +8,7 @@ from customtkinter import CTkLabel, CTkTabview, CTkEntry, CTkButton, CTkFont
 import os
 from CTkListbox import CTkListbox
 from CTkMessagebox import CTkMessagebox
-from test import encrypt, decrypt, FileNameDatabase
+from handlers import encrypt, decrypt, FileNameDatabase
 
 
 # ctk.set_appearance_mode("Dark")
