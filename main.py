@@ -121,7 +121,7 @@ def decrypt_file_picker(master):
     fb = FileNameDatabase()
     label = CTkLabel(
         master,
-        text="Youtube video tags",
+        text="Encrypted Files",
         font=CTkFont(family="Arial", size=16, weight="bold"),
     )
     label.grid(row=1, column=0, pady=(20, 5), sticky="W", padx=10)
